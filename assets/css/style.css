@@ -1,0 +1,57 @@
+/* *common css code*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+h1,h2,h3,h4,h5,h6,p,a,ul,li,ol{
+    margin: 0px;
+    padding: 0px;
+}
+
+/* *common css code */
+
+/* section code start */
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.counter{
+    display: flex; 
+    width: 500px;
+}
+
+.counter *{
+    width: 33.33%;
+    height: 60px;
+    border: none;
+}
+
+.counter .Diminish{
+    background-color: lightcoral;
+    font-size: 24px;
+    color: white;
+
+}
+.counter .Enhance{
+    background-color: lightgreen;
+    font-size: 24px;
+    color: white;
+}
+.counter input{
+    border: 0.5px solid slategrey;
+    text-align: center;
+}
+/* section code End */
